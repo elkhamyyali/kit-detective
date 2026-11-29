@@ -8,7 +8,7 @@ const MAX_GUESSES = 6;
 const ZOOMS = [4.2, 3.3, 2.6, 2.0, 1.55, 1.0];
 const MIN_YEAR = 1900;
 const MAX_YEAR = 2026;
-const SITE_URL = "https://kitdetective.vercel.app";
+const SITE_URL = "https://kit-detective.vercel.app";
 
 const EMOJI = { both: "\u{1F7E9}", half: "\u{1F7E8}", none: "\u2B1B" };
 

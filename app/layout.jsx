@@ -1,6 +1,6 @@
 import "./globals.css";
 
-const SITE = "https://kitdetective.vercel.app";
+const SITE = "https://kit-detective.vercel.app";
 
 export const viewport = {
   themeColor: "#0b0d10",
@@ -11,7 +11,7 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(SITE),
   title: {
-    default: "Kit Detective — guess the football kit and season",
+    default: "Kit Detective: guess the football kit and season",
     template: "%s · Kit Detective",
   },
   description:
@@ -28,7 +28,7 @@ export const metadata = {
   authors: [{ name: "TacticPulse" }],
   manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "Kit Detective — guess the football kit and season",
+    title: "Kit Detective: guess the football kit and season",
     description:
       "One cropped shirt. Six guesses. Name the club and the season. A new football kit puzzle every day.",
     url: SITE,
@@ -38,7 +38,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kit Detective — guess the football kit and season",
+    title: "Kit Detective: guess the football kit and season",
     description: "One cropped shirt. Six guesses. Name the club and the season.",
     images: ["/og.png"],
   },

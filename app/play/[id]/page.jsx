@@ -16,7 +16,7 @@ export function generateMetadata({ params }) {
   return {
     title: `Practice: ${team.name} ${p.seasonLabel}`,
     description: `Play the ${team.name} ${p.seasonLabel} kit as a practice round in Kit Detective.`,
-    alternates: { canonical: `https://kitdetective.vercel.app/play/${p.id}` },
+    alternates: { canonical: `https://kit-detective.vercel.app/play/${p.id}` },
   };
 }
 

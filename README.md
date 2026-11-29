@@ -3,7 +3,7 @@
 A daily football kit puzzle. One cropped shirt, six guesses: name the club and the season.
 The crop pulls back with every miss, and a new kit lands every day at 00:00 UTC.
 
-Live: https://kitdetective.vercel.app
+Live: https://kit-detective.vercel.app
 
 ## What it does
 

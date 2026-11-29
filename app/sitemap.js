@@ -1,6 +1,6 @@
 import { PUZZLES } from "@/lib/puzzles";
 
-const BASE = "https://kitdetective.vercel.app";
+const BASE = "https://kit-detective.vercel.app";
 
 export default function sitemap() {
   const now = new Date();

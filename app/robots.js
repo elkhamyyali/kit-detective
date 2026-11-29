@@ -1,4 +1,4 @@
-const BASE = "https://kitdetective.vercel.app";
+const BASE = "https://kit-detective.vercel.app";
 
 export default function robots() {
   return {
