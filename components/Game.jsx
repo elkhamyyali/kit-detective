@@ -146,7 +146,7 @@ function TeamPicker({ value, onChange, disabled }) {
   );
 }
 
-function Stage({ puzzle, zoom, dayLabel, guesses }) {
+function Stage({ puzzle, zoom, dayLabel, guesses, zoomedOut }) {
   return (
     <div className="stage-card">
       <div
@@ -160,7 +160,7 @@ function Stage({ puzzle, zoom, dayLabel, guesses }) {
         </div>
       </div>
       <div className="stage-foot">
-        <span>{6 - guesses.length} {6 - guesses.length === 1 ? "guess" : "guesses"} left</span>
+        <span>{zoomedOut ? "Kit revealed" : `${6 - guesses.length} ${6 - guesses.length === 1 ? "guess" : "guesses"} left`}</span>
         <div className="dots" aria-hidden="true">
           {Array.from({ length: MAX_GUESSES }).map((_, i) => (
             <span key={i} className={`dot ${i < guesses.length ? "used" : ""}`} />
@@ -357,7 +357,7 @@ export default function Game({ practicePuzzleId = null }) {
 
   return (
     <div className="game">
-      <Stage puzzle={puzzle} zoom={zoom} dayLabel={dayLabel} guesses={guesses} />
+      <Stage puzzle={puzzle} zoom={zoom} dayLabel={dayLabel} guesses={guesses} zoomedOut={finished} />
 
       <div className="panel">
         <div className="panel-head">
